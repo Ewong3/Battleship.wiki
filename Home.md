@@ -1,1 +1,1 @@
-Welcome to the Battleship wiki!
+The Battleship is a web game where you can play the traditional Battleships Game. Each player takes turns to shoot coordinates on the board in an attempt to sink the other player's ships. Once all opposing ships have been sunk, a winner is declared.
